@@ -1,7 +1,7 @@
 import 'package:google_generative_ai/google_generative_ai.dart'; // Import the required package
 
 class GeminiService {
-  final String APIKEY = 'AIzaSyCPPLqwQu_yVMa3SLIVAklx4CodqDyXO0M';
+  final String APIKEY = 'AIzaSyCPPLqwQu_yVMa3SLIV****************M';
 
   GeminiService();
 
